@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Amirhosein 👋
 
-<!--
-**abdalkhaniamirhossein/abdalkhaniamirhossein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Aspiring Data Analyst** | Excel | SQL | Python  
 
-Here are some ideas to get you started:
+I'm learning data analytics and building real projects to gain hands-on experience in data cleaning, visualization, and storytelling.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Skills
+- Excel (Dashboards, Charts, Data Cleaning)
+- SQL (Joins, Aggregations, Data Queries)
+- Python (pandas, matplotlib)
+- Data Visualization and KPIs
+
+## 📊 My Projects
+- [Excel Sales Dashboard](https://github.com/abdalkhaniamirhossein/Sales-Dashboard-Excel)
+- [Data Cleaning with Python](#coming-soon)
+- [SQL Analysis Queries](#coming-soon)
+
+## 🌱 What I'm Working On
+- Creating more data projects for my portfolio  
+- Learning Power BI for interactive dashboards  
+
+## 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/amirhossein-abdalkhani-523931395](https://www.linkedin.com/in/amirhossein-abdalkhani-523931395)
+- **Email:** abdalkhaniamirhossein@gmail.com
